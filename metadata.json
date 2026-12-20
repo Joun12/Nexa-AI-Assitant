@@ -1,0 +1,6 @@
+{
+  "name": "Nexa AI",
+  "description": "Intelligent AI Agent and MCP workflow automation assistant platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
